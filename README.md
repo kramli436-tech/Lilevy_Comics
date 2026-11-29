@@ -36,7 +36,6 @@
 - **Widget Layar Utama Android**: Pantau judul terakhir dibaca, streak harian, target baca, dan hitung mundur anime langsung dari Home Screen, lalu ketuk untuk langsung lanjut membaca.
 - **Cadangkan & Pulihkan Data Lokal (`.lilevy.json`)**: Ekspor dan impor seluruh progres (favorit, riwayat, rating, catatan, level/XP, kartu, watchlist, pengaturan) secara aman lewat penyimpanan perangkat saat ganti HP.
 - **Penyimpanan Offline Dinamis & 5 Tema Estetik**: Kapasitas unduhan offline menyesuaikan otomatis sisa ruang HP (menyisakan 150 MB aman untuk sistem) serta 5 palet tema (*Sumi Dark*, *Washi Light*, *AMOLED*, *Indigo Malam*, *Matcha Sage*).
-- **Keamanan Rilis Publik Berlapis**: Verifikasi integritas sertifikat & paket ganda (native C stripped 16KB-aligned + `/proc/self/cmdline` + pemeriksaan runtime berkelanjutan), anti-repackaging, anti-cloner, anti-debugger/hook (Frida/Xposed/LSPosed/Zygisk/SandHook/Pine), obfuskasi agresif R8, penolakan backup ADB/ekstraksi data, serta kebijakan TLS ketat.
 
 ---
 
