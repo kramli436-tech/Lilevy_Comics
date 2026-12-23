@@ -1,56 +1,58 @@
 <div align="center">
-  <img src="./lilevy-comics-showcase.jpeg" width="250" alt="LILEVY COMICS UI/UX Design Showcase">
+  <img src="./lilevy-comics-showcase.jpeg" width="250" alt="Lilevy UI/UX Design Showcase">
 </div>
 
-# Lilevy Comics
+# Lilevy
 
-**Lilevy Comics** adalah aplikasi pembaca komik Android (Manga, Manhwa, dan Manhua) sekaligus hub **Jadwal, Trailer & Berita Anime Bahasa Indonesia** dengan sistem progres interaktif (*Level/XP*, *Misi Harian & Mingguan*, *Koleksi Kartu Harian Gratis*, *Mini-Game Santai*, *Lilevy Wrapped*), fitur pembaca lengkap (*Auto-Scroll*, *Filter Mata Malam*, *Galeri Panel Favorit*, *Jurnal & Rating*), **1.120 lencana kolektor**, **Widget Layar Utama Android**, **Cadangkan & Pulihkan Data Lokal (`.lilevy.json`)**, penyimpanan offline dinamis, notifikasi foto sampul cerdas tanpa duplikat, serta **100% bebas iklan dan tanpa login**.
+**Lilevy** adalah aplikasi Android terpadu untuk membaca komik (**Manga, Manhwa, dan Manhua**) sekaligus menonton **Film Sub Indo, Series/Drama Sub Indo, Anime Sub Indo 1080p FHD, Jadwal Tayang Mingguan, Trailer Bioskop & Anime, serta Berita Anime Bahasa Indonesia**. Seluruh antarmuka mengusung desain minimalis modern (**Obsidian Dark**, **Washi Light**, dan **AMOLED Black**), berjalan **100% lokal tanpa login dan bebas iklan/pop-up**, serta dilengkapi proteksi keamanan dan privasi berlapis.
 
-- **Versi**: 4.1.0
-- **Platform**: Android 7.0 ke atas (Responsif untuk Ponsel, Foldable, Tablet & layar lebar)
-- **Akun / Login**: Tidak diperlukan (seluruh data tersimpan lokal di perangkat & bisa dicadangkan mandiri)
+- **Versi**: 4.2.0
+- **Platform**: Android 7.0 ke atas (Responsif untuk HP low-end, ponsel layar penuh, foldable, hingga tablet)
+- **Akun / Login**: Tidak diperlukan (seluruh data tersimpan terenkripsi lokal di perangkat & dapat dicadangkan mandiri lewat `.lilevy.json`)
 
 ---
 
-## Pembaruan Terbaru (v4.1.0)
+## Pembaruan Terbaru (v4.2.0)
 
-- **Antarmuka Lebih Lega & Tidak Sempit**:
-  - **Profil Bertab 3 Ruang** (*Aktivitas*, *Setelan*, *Tentang*) menggantikan tumpukan kartu panjang, lengkap dengan palet tema gulir horizontal yang lebar dan filter misi Harian/Mingguan.
-  - **Beranda Editorial Lapang**: *Lanjut Baca* ditempatkan langsung di bawah Sorotan, rak *Untuk Kamu* & *Populer* disatukan dengan switcher halus, serta *Ruang Lilevy* membuka panel bawah lega untuk Kejutan Acak, Koleksi Kartu, Mini-Game, Wrapped, dan Target Baca.
-  - **Reader Dock Ringkas**: Bilah kontrol bawah lebih bersih dengan tombol *Prev* & *Next* berukuran minimal `44dp` dan bilah kecepatan *Auto-Scroll* yang hanya muncul saat aktif.
-- **Perbaikan Navigasi Chapter**: Mengatasi komik yang sebelumnya terjebak di Chapter 1 atau tombol *Next* tidak berpindah chapter, dengan resolusi navigasi lintas daftar chapter, pemblokiran tautan balik ke chapter yang sama, dan opsi *Coba Lagi* / jalur alternatif.
-- **Notifikasi Update Tanpa Duplikat Berulang**: Deduplikasi berbasis judul & nomor chapter monotonik serta penguncian worker mencegah notifikasi berulang untuk judul dan chapter yang sama.
-- **Pengiriman Masukan Lebih Andal**: Perbaikan header pengiriman, percobaan ulang otomatis, serta tombol *Coba Kirim Ulang* & *Salin Pesan*.
+- **Identitas & Desain Terpadu "Lilevy"**:
+  - Redesain menyeluruh 14 layar menjadi lebih sederhana, konsisten dengan aksen merah crimson, Navbar kurva transparan penuh, serta penyatuan pengalaman baca Komik dan Tonton Video dalam satu aplikasi.
+  - Desain baru layar notifikasi pembaruan aplikasi dan halaman panduan awal pengguna.
+- **Tonton Terpadu (Film, Series, Anime 1080p FHD & Berita ID)**:
+  - Pemutar langsung di dalam aplikasi (1080p FHD / 720p HD) tanpa browser eksternal, bebas iklan dan pop-up, lengkap dengan **Subtitle Indonesia (CC)**, pilihan Season & Episode, **Season & Bagian Terkait**, serta panel **Tautan Unduh** (termasuk **Unduhan Batch Full Episode** untuk anime tamat).
+  - Status Anime **Sedang Tayang** dan **Tamat** tersinkronisasi secara realtime dengan **Jadwal Mingguan (WIB/WITA/WIT)** beserta poster vertikal resmi.
+  - Perbaikan pembukaan anime Tamat dan percepatan drastis waktu muat halaman **Detail Tayangan**.
+- **Komik Anti-Judul Ganda, Sampul Portrait Konsisten & Unduh Rentang Chapter**:
+  - Deduplikasi pintar lintas sumber untuk Manga, Manhwa, dan Manhua sehingga tidak ada judul ganda dan daftar chapter selalu lengkap.
+  - Sampul komik portrait konsisten antara grid katalog dan halaman profil komik tanpa gambar terpotong.
+  - Fitur baru **Unduh Rentang Chapter Offline** (pilih langsung dari chapter awal hingga akhir sesuai kebutuhan) serta **Auto-Muat** saat gulir tanpa tombol tambahan.
+- **Performa Anti-Lag & Bebas ANR**:
+  - Perpindahan 5 tab utama instan tanpa memuat ulang layar, optimalisasi memori dan pemuatan gambar agar responsif bahkan pada perangkat Android spesifikasi rendah.
+- **Profil Kreatif, Koleksi Kartu Foil 3D, Arena Mini-Game & Wrapped**:
+  - Ubah foto profil & bio sesuka hati, koleksi **Kartu Foil 3D** gratis harian, **4 Mini-Game** di Arena Arcade, **Lilevy Wrapped** terpadu, **1.120 Lencana Kolektor**, serta **Widget Layar Utama** bergaya Bento.
+- **Peningkatan Keamanan & Privasi Lokal**:
+  - Penyimpanan data lokal terenkripsi berbasis Android Keystore, perlindungan layar baca anti-tangkapan layar, penguncian ketat pemutar tertanam, serta verifikasi integritas & koneksi jaringan berlapis.
 
 ---
 
 ## Fitur Utama
 
-### 1. Desain Editorial Lega, Kontras Terukur & Responsif Multi-Perangkat
-- **Desain Responsif Multi-Perangkat**: Menyesuaikan otomatis pada ponsel ringkas, layar split-screen, foldable, hingga tablet 10-13 inci (grid 2 hingga 6 kolom, panel navigasi samping *Navigation Rail* pada layar lebar, kolom baca terpusat agar panel webtoon tetap tajam), kontras WCAG AA di 5 tema, serta *Floating Capsule Dock* di ponsel.
-- **Sorotan 10 Update Baru Loop Dua Arah (*Infinite Hero Pager*)**: Karusel sorotan di Beranda selalu menampilkan hingga 10 komik yang baru saja diperbarui tanpa duplikasi judul/sampul, mendukung putaran tak terbatas ke kiri maupun ke kanan, lengkap dengan indeks halaman, titik navigasi interaktif, dan tombol *Baca* langsung.
-- **Pustaka Bergaya Arsip Buku Pribadi**: Tab *Favorit* (pilihan tampilan Rak Sampul 3-kolom atau Indeks Katalog dengan rating & catatan pribadi), *Riwayat* (kartu fokus *Terakhir Dibaca* dan log kronologis Hari Ini / Kemarin / Sebelumnya), *Offline* (grafik penyimpanan tersegmentasi dinamis & daftar chapter offline yang bisa dibuka per chapter), serta *Panel* (galeri kurasi dua kolom).
-- **Pembaca Komik Bebas Iklan**: Auto-Scroll (*Hands-Free Webtoon Mode*), Filter Mata Malam (*Anti-Blue-Light*) + kecerahan independen, Simpan Panel Favorit, serta Jurnal & Rating Pribadi `1-5★`.
+### 1. Komik (Manga, Manhwa, Manhua)
+- **Beranda Komik**: Sorotan 10 Update Baru loop dua arah, Lanjut Baca, Untuk Kamu, Mood Baca, dan Auto-Muat tanpa batas.
+- **Pembaca Bebas Iklan**: Mode Webtoon Vertikal & Manga RTL, Auto-Scroll, Filter Mata Malam, kontrol kecerahan, navigasi tombol volume, Simpan Panel Favorit, Jurnal & Rating `1-5★`, serta **Unduh Rentang Chapter Offline**.
+- **Pencarian Berfaset**: Filter format, multi-genre (sertakan/kecualikan), rating minimum, status, dan pencarian cepat tanpa duplikasi.
 
-### 2. Gamifikasi Harian & Hiburan Ringan (100% Lokal & Gratis)
-- **Misi Harian (Reset Tiap Hari) & Mingguan (Reset Tiap Senin), XP, Level & Perisai Streak**: Misi harian serta progres target streak direset otomatis tiap pergantian hari (00:00), sedangkan misi mingguan tetap terjaga sepanjang pekan (Senin-Minggu). Kumpulkan XP untuk naik level serta **Perisai Streak (*Streak Freeze*)** yang otomatis menyelamatkan streak jika terlewat 1 hari.
-- **Koleksi Kartu Harian Gratis + Etalase Profil**: Dapatkan tiket gratis setiap hari untuk membuka kartu koleksi komik & anime dalam 5 tingkat kelangkaan (*Common*, *Rare*, *Epic*, *Legendary*, *Mythic*) dengan animasi flip 3D dan pajang hingga 3 kartu favorit di etalase Profil.
-- **Mini-Game Santai**: Mainkan *Tebak Sampul Blur* dan *Duel Skor Anime* langsung di dalam aplikasi untuk bonus XP & rekor skor.
-- **Lilevy Wrapped & Analitik Baca Akurat**: Ringkasan statistik, jam favorit baca (jendela 2 jam tersibuk dari histori & sesi baca nyata), komposisi proporsional genre favorit, kepribadian pembaca estetik, serta **poster Top 1-3 Komik Terfavoritmu** yang langsung tampil di layar dan tersemat di ekspor gambar PNG.
-- **1.120 Lencana Kolektor (9 Tingkat Kesulitan)**: Dari *Mudah* hingga *Transenden* lengkap dengan pencarian, filter tier, dan pelacakan progres langsung.
+### 2. Tonton Terpadu (Film & Series, Anime, Berita ID)
+- **Film & Series Sub Indo**: Pemutar 1080p FHD terkunci anti pop-up dengan Subtitle Indonesia (CC), pilihan Season & Episode, Trailer Bioskop & Anime, serta Tautan Unduh.
+- **Anime Sub Indo**: Tab **Sedang Tayang**, **Tamat**, dan **Jadwal Mingguan** (WIB/WITA/WIT), pemutar HD/FHD langsung bebas iklan, riwayat posisi tonton otomatis (*Auto-Resume*), serta **Unduhan Batch Full Episode**.
+- **Berita ID**: Berita anime lokal dan global terbaru dalam Bahasa Indonesia.
 
-### 3. Eksplorasi Cerdas, Jadwal, Trailer & Berita Anime
-- **Mood Baca & Rekomendasi Untuk Kamu**: Pilih suasana baca (*Aksi Seru*, *Fantasi*, *Romansa*, *Santai*, *Misteri*, *Isekai*) dan temukan rekomendasi lokal sesuai selera bacaan Anda.
-- **Pencarian Terfilter, Lanjutan & Berfaset (*Jelajah Karya*)**: Menyimpan halaman & posisi gulir Peringkat secara penuh (tidak memuat ulang saat kembali dari komik) dengan *Auto-Muat* berkelanjutan, panel pencarian lanjutan (mode pencocokan kata kunci, multi-genre 3-keadaan sertakan `+` / kecualikan `−`, rating minimum, chapter minimum, khusus berwarna, 6 mode urutan), serta jumlah faset langsung (*Faceted Search*).
-- **Hub Anime Terpisah (Jadwal, Trailer, Berita & Diikuti)**: Pantau jadwal tayang mingguan (WIB/WITA/WIT) dengan hitung mundur langsung, tonton trailer resmi aktif (*Series Anime*, *Film Anime*, *Film XXI*, dan *IMAX*) yang terbarui otomatis langsung di pemutar layar penuh dalam aplikasi, serta baca berita anime terbaru Bahasa Indonesia pada tab khusus.
-
-### 4. Utilitas, Privasi & Cadangan Lokal
-- **Widget Layar Utama Android**: Pantau judul terakhir dibaca, streak harian, target baca, dan hitung mundur anime langsung dari Home Screen, lalu ketuk untuk langsung lanjut membaca.
-- **Cadangkan & Pulihkan Data Lokal (`.lilevy.json`)**: Ekspor dan impor seluruh progres (favorit, riwayat, rating, catatan, level/XP, kartu, watchlist, pengaturan) secara aman lewat penyimpanan perangkat saat ganti HP.
-- **Penyimpanan Offline Dinamis & 5 Tema Estetik**: Kapasitas unduhan offline menyesuaikan otomatis sisa ruang HP (menyisakan 150 MB aman untuk sistem) serta 5 palet tema (*Sumi Dark*, *Washi Light*, *AMOLED*, *Indigo Malam*, *Matcha Sage*).
+### 3. Gamifikasi, Utilitas & Privasi Lokal
+- **Misi Harian & Mingguan**, Level/XP, Perisai Streak, **Koleksi Kartu Foil 3D**, **Arena Mini-Game**, **Lilevy Wrapped**, dan **1.120 Lencana Kolektor**.
+- **Widget Layar Utama Android** & **Cadangkan/Pulihkan Data Mandiri (`.lilevy.json`)**.
+- **3 Pilihan Tema Minimalis**: *Obsidian Dark*, *Washi Light*, dan *AMOLED Black*.
 
 ---
 
 ## Privasi
 
-Seluruh data favorit, rak koleksi, riwayat baca, catatan, panel tersimpan, streak, level/XP, kartu koleksi, 1.120 lencana, preferensi tampilan, dan file chapter offline disimpan secara lokal di perangkat Anda. Anda dapat mencadangkan atau memulihkannya kapan saja melalui file `.lilevy.json`.
+Seluruh data favorit, bookmark, riwayat baca/tonton, catatan, panel tersimpan, streak, level/XP, kartu koleksi, 1.120 lencana, preferensi tampilan, dan unduhan offline tersimpan secara terenkripsi dan lokal di perangkat Anda tanpa memerlukan akun.
