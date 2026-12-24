@@ -6,13 +6,27 @@
 
 **Lilevy** adalah aplikasi Android terpadu untuk membaca komik (**Manga, Manhwa, dan Manhua**) sekaligus menonton **Film Sub Indo, Series/Drama Sub Indo, Anime Sub Indo 1080p FHD, Jadwal Tayang Mingguan, Trailer Bioskop & Anime, serta Berita Anime Bahasa Indonesia**. Seluruh antarmuka mengusung desain minimalis modern (**Obsidian Dark**, **Washi Light**, dan **AMOLED Black**), berjalan **100% lokal tanpa login dan bebas iklan/pop-up**, serta dilengkapi proteksi keamanan dan privasi berlapis.
 
-- **Versi**: 4.2.2
+- **Versi**: 4.2.3
 - **Platform**: Android 7.0 ke atas (Responsif untuk HP low-end, ponsel layar penuh, foldable, hingga tablet)
 - **Akun / Login**: Tidak diperlukan (seluruh data tersimpan terenkripsi lokal di perangkat & dapat dicadangkan mandiri lewat `.lilevy.json`)
 
 ---
 
-## Pembaruan Terbaru (v4.2.2 - Keamanan, Kecepatan & Stabilitas)
+## Pembaruan Terbaru (v4.2.3 - Performa, Stabilitas, Sampul & Keamanan)
+
+- **Sampul Komik Portrait Penuh & Pencarian Realtime**:
+  - Perbaikan rasio sampul portrait pada katalog dan profil komik agar gambar tidak terpotong, disertai pencarian sampul realtime otomatis untuk komik yang sampulnya belum tersedia.
+- **Perbaikan Tonton Film, Jadwal Anime & Trailer**:
+  - Peningkatan keandalan koneksi katalog Film, fallback multi-sumber serta cache lokal untuk Jadwal Anime mingguan dan Trailer agar selalu stabil dan bebas timeout.
+- **Percepatan Cold-Start, Detail Tayangan & Pemutar Video**:
+  - Optimalisasi koneksi paralel dan pemanasan awal latar belakang agar pembukaan pertama kali pada Beranda Komik, Pencarian, Tonton, Detail Tayangan, dan pemutaran video jauh lebih cepat dan responsif.
+  - Penyempurnaan tampilan kurva header pada layar notifikasi pembaruan aplikasi.
+- **Pengerasan Keamanan & Privasi Penuh**:
+  - Enkripsi berlapis pada penyimpanan dan cache lokal, perlindungan koneksi jaringan anti-penyadapan, pembersihan menyeluruh jejak statis paket rilis ARM, serta verifikasi otomatis keaslian sertifikat dan SHA-256 sebelum pemasangan pembaruan.
+
+---
+
+## Pembaruan Sebelumnya (v4.2.2)
 
 - **Pengerasan Keamanan & Privasi Lanjutan**:
   - Enkripsi berlapis pada penyimpanan dan cache lokal, perlindungan koneksi jaringan anti-penyadapan, pembersihan total jejak statis paket rilis, serta pra-verifikasi keaslian sertifikat dan SHA-256 sebelum pemasangan pembaruan.
