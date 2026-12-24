@@ -6,13 +6,22 @@
 
 **Lilevy** adalah aplikasi Android terpadu untuk membaca komik (**Manga, Manhwa, dan Manhua**) sekaligus menonton **Film Sub Indo, Series/Drama Sub Indo, Anime Sub Indo 1080p FHD, Jadwal Tayang Mingguan, Trailer Bioskop & Anime, serta Berita Anime Bahasa Indonesia**. Seluruh antarmuka mengusung desain minimalis modern (**Obsidian Dark**, **Washi Light**, dan **AMOLED Black**), berjalan **100% lokal tanpa login dan bebas iklan/pop-up**, serta dilengkapi proteksi keamanan dan privasi berlapis.
 
-- **Versi**: 4.2.3
+- **Versi**: 4.2.4
 - **Platform**: Android 7.0 ke atas (Responsif untuk HP low-end, ponsel layar penuh, foldable, hingga tablet)
 - **Akun / Login**: Tidak diperlukan (seluruh data tersimpan terenkripsi lokal di perangkat & dapat dicadangkan mandiri lewat `.lilevy.json`)
 
 ---
 
-## Pembaruan Terbaru (v4.2.3 - Performa, Stabilitas, Sampul & Keamanan)
+## Pembaruan Terbaru (v4.2.4 - Perbaikan Pembaruan Otomatis Lintas Perangkat)
+
+- **Perbaikan Verifikasi Pembaruan Dalam Aplikasi untuk Semua Merek Android**:
+  - Memperbaiki kendala error palsu verifikasi sertifikat saat memperbarui aplikasi di sebagian perangkat Android (ColorOS/OPPO/Realme, MIUI/Xiaomi, Vivo, dan Android 9-12) sehingga pembaruan langsung dari dalam aplikasi berjalan mulus sekaligus tetap memverifikasi keaslian tanda tangan APK v2/v3 dan checksum SHA-256 secara ketat.
+- **Mencakup Seluruh Peningkatan v4.2.3**:
+  - Sampul komik portrait penuh & pencari sampul realtime, perbaikan Tonton Film & Jadwal Anime mingguan, percepatan drastis cold-start/Detail Tayangan/pemutaran video, serta pengerasan keamanan penuh.
+
+---
+
+## Pembaruan Sebelumnya (v4.2.3)
 
 - **Sampul Komik Portrait Penuh & Pencarian Realtime**:
   - Perbaikan rasio sampul portrait pada katalog dan profil komik agar gambar tidak terpotong, disertai pencarian sampul realtime otomatis untuk komik yang sampulnya belum tersedia.
